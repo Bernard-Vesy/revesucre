@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "DM Sans", "Avenir Next", Avenir, sans-serif;
+  color: #423127;
+  background: #f9f6f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+
+  --cream: #f9f6f0;
+  --white: #fffdfa;
+  --ink: #423127;
+  --muted-dark: #76695f;
+  --muted: #95887d;
+  --gold: #b08d5d;
+  --gold-dark: #8d6948;
+  --pale-rose: #efe2d7;
+  --soft-beige: #eee8dd;
+  --line: #e5ddd3;
+  --sans: "DM Sans", "Avenir Next", Avenir, sans-serif;
+  --serif: "Cormorant Garamond", "Baskerville", "Times New Roman", serif;
+}
+
+* { box-sizing: border-box; }
+
+html { min-width: 320px; scroll-behavior: smooth; }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+body,
+button,
+input,
+select,
+textarea { font-family: var(--sans); }
+
+a { color: inherit; text-decoration: none; }
+
+button,
+input,
+select,
+textarea { font-size: inherit; }
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--gold-dark);
+  outline-offset: 3px;
+}
+
+::selection { background: #e7d4be; color: var(--ink); }
